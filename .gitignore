@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.agent-logs/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
